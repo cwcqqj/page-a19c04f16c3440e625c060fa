@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "bad136febe23f325da5ee59e",
+  "owner": "cwcqqj",
+  "repo": "page-a19c04f16c3440e625c060fa",
+  "title": "BLUEDAIR",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a19c04f16c3440e625c060fa",
+      "a": "BLUEDAIR",
+      "b": "2027最新官网",
+      "entity": "BLUEDAIR",
+      "brand": "BLUEDAIR",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4ff2ffd37190c6e101619305efd64eef89b97bfc3d9c80486a2eba62f9d60774",
+      "content": {
+        "primary_entity": "BLUEDAIR",
+        "keyword1": "BLUEDAIR",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据常用设备选择适配的客户端，按订阅信息完成配置。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "按设备与流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选定套餐开始连接",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置和套餐对比展开。基础版适合手机与平板轻度使用，旗舰版覆盖五台设备并优化游戏与流媒体，团队版面向多设备与高带宽场景。订阅周期分为月付与年付，年付方案折算后更省。先确认常用设备数量与每月流量需求，再对照套餐权益做选择。",
+          "AI_FEATURES_INTRO": "从设备数量、流量用量和订阅周期三个角度挑选套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按日常设备数量匹配。",
+          "AI_FEATURE_TEXT_2": "每月流量从 100GB 到 1000GB 分档，重度流媒体或大文件传输可考虑旗舰版以上。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付价格更低，基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元。",
+          "AI_FEATURE_TITLE_1": "设备数量对应",
+          "AI_FEATURE_TITLE_2": "流量分档",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选套餐到配置订阅，按三个步骤完成设置。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "BLUEDAIR 提供多种套餐，覆盖手机、平板与桌面设备。按设备数量与流量需求选定方案，分别查看各客户端的配置要求，再导入订阅信息即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择订阅",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，300GB 流量",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，1000GB 流量",
+          "AI_PLANS_INTRO": "基础版适合个人轻量使用，旗舰版兼顾流媒体与游戏，团队版面向多设备高带宽场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "确认常用设备数量与每月大概流量，对照基础版、旗舰版、团队版的权益做选择。",
+          "AI_STEP_TEXT_2": "查看所选客户端对系统版本和网络环境的要求，准备好订阅所需信息。",
+          "AI_STEP_TEXT_3": "在客户端中按文档导入订阅信息，保存后连接节点即可使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "按需选择 BLUEDAIR 套餐",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。可按设备数量与月流量选择。",
+          "AI_FAQ_ANSWER_2": "在客户端订阅页面粘贴订阅链接，保存后更新节点列表即可。不同客户端菜单名称略有差异，可参考对应客户端文档。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_4": "旗舰版含 IPLC 专线游戏加速优化和 7x24 优先工单支持，适合对延迟和稳定性要求高的用户。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供企业定制路由和专属客户经理服务，适合小型团队协作。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐在流量和设备数量上有什么区别？",
+          "AI_FAQ_QUESTION_2": "如何将订阅导入客户端？",
+          "AI_FAQ_QUESTION_3": "年付和月付如何选择？",
+          "AI_FAQ_QUESTION_4": "旗舰版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_5": "团队版能多人共享吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kq365l.com",
+    "host": "xn--9kq365l.com"
+  },
+  "file_hashes": {
+    "index.html": "f881e453d60f792ec42046e4224666d7e973493b6a4d5197ff78c5380994c564",
+    "sitemap.xml": "4182a54f993b919c5aa604d25aed27e5c9fe04ace99c1a5a8d0fddd21c79f8ff",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9d72626714f7596b83ef4b242814c405b88747de52ed3b8eed2619e78fd1ea7d",
+    "robots.txt": "c9dbf7344b02e5535d57af89827f7af7235c117650220450cc2b485a45b90985",
+    "90a1027413fa1d724b9ea292fa989f38.txt": "bf1c74c95372a548f24ea18ba458c86b21b52ac3d352dcc3e2c0fb0ed9a71559"
+  },
+  "revision": "5ee6fbeac11baea5330f51cf584346189a3f8d0c5e771d50868a6d11b43f0253"
+}
